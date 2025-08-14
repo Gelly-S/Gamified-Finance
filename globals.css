@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji; }
+button { cursor: pointer; }
+.card { background: white; border-radius: 1rem; padding: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,.05); }
+.input { width: 100%; padding: .6rem .8rem; border: 1px solid #e5e7eb; border-radius: .75rem; }
+.badge { background: #f1f5f9; padding: .25rem .5rem; border-radius: .75rem; font-size: .8rem; }
+.btn { background: #111827; color: white; padding: .6rem .9rem; border: none; border-radius: .75rem; }
+.btn.secondary { background: #e5e7eb; color: #111827; }
+.grid { display: grid; gap: 1rem; }
+.grid-2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.progress { height: .6rem; background: #e5e7eb; border-radius: .5rem; overflow: hidden; }
+.progress > div { height: 100%; background: linear-gradient(90deg,#60a5fa,#a78bfa); }
